@@ -1,0 +1,27 @@
+{
+  "name": "batchbite",
+  "version": "1.0.0",
+  "description": "BatchBite - Home Food Business Management Platform (MERN Stack)",
+  "scripts": {
+    "dev": "npm --prefix client run dev",
+    "client": "npm --prefix client run dev",
+    "start": "npm --prefix server start",
+    "server": "npm --prefix server start",
+    "server:dev": "npm --prefix server run dev",
+    "seed": "npm --prefix server run seed",
+    "server:seed": "npm --prefix server run seed",
+    "client:build": "npm --prefix client run build"
+  },
+  "keywords": [
+    "mern",
+    "food-business",
+    "pre-orders",
+    "batch-management",
+    "home-baker",
+    "react",
+    "nodejs",
+    "mongodb"
+  ],
+  "author": "BatchBite Team",
+  "license": "ISC"
+}
